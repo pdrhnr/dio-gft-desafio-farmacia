@@ -31,8 +31,7 @@ Etapa 3:
 ## Conclusão
 A implementação de ferramentas na empresa Abstergo Pharmaceutical Industries tem como esperado os diversos benefícios das ferramentas acima citadas, o que aumentará a eficiência e a produtividade da empresa. Recomenda-se a continuidade da utilização das ferramentas implementadas e a busca por novas tecnologias que possam melhorar ainda mais os processos da empresa.
 
-## Anexos
-[lista de anexos, como manuais, documentos, planilhas, entre outros] <br>
+## Anexos <br>
 1: https://aws.amazon.com/pt/ec2/ <br>
 2: https://aws.amazon.com/pt/lambda/ <br>
 3: https://aws.amazon.com/pt/rds/ <br>
